@@ -1,0 +1,1 @@
+SET GLOBAL sql_mode = REPLACE(@@sql_mode, 'ONLY_FULL_GROUP_BY', ''); // coriger les group by
